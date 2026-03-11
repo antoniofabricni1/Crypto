@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    </head>
+    <body onload="racun();">
+    <main>
+        <nav class="centar-h centar-v">
+            <img src="slike/logo4.png" alt="">
+            <a class="centar-h" id="naslov" href="index.html">Crypto</a>
+        </nav>
+        <section class="centar-h" id="pocetniDio">
+            <div id="pocetniDioText">
+                <h1>Kriptovalute</h1>
+                <p>Kriptovaluta je vrsta digitalnog novca. Djeluje na osnovi kriptografskih algoritama. Ima sve osobine prave valute, osim što iza njih ne stoji autoritet države i postoje samo u elektroničkom obliku.</p>
+            </div>
+        </section>
+        <section>
+            <div id="informacijeNaslov">
+                <h1 >Informacije</h1>
+                <hr>
+            </div>
+            <div class="informacije">
+                    <img class="informacijeSlika" src="slike/cryptocurrency-gb54ac4812_640.jpg" alt="">
+                <div  class="informacijeText" >
+                    <h2>Kako su nastale kriptovalute?</h2>
+                    <hr>
+                    <p>Korijeni digitalnih valuta sežu u 1990-te. Prva povijesna kriptovaluta je <span class="naglaseno">bitcoin.</span> Za kriptovalute je bitna adresa, privatni ključ, <span class="naglaseno">blokchain,</span> sporedni lanac, rudarenje, a kriptografija je <span class="naglaseno">asimetrična.</span> Poslije su se pojavile i druge koje su preuzele rješenja iz bitcoina. Od važnijih su još uz bitcoin, <span class="naglaseno">litecoin,</span> <span class="naglaseno">dogecoin,</span> <span class="naglaseno">ripple</span> i <span class="naglaseno">ethereum</span></p>
+                    <a href="#valuteText">Saznaj više</a>
+                </div>
+            </div>
+            <div class="informacije ">
+                <img class="informacijeSlika centar-v" src="slike/blockchain-ga8591c976_640.jpg" alt="">
+            <div  class="informacijeText" >
+                <h2>Bitcoin</h2>
+                <hr>
+                <p>Bitcoin je <span class="naglaseno">decentralizirana,</span> distribuirana, anonimna platna mreža. Bitcoin platna mreža funkcionira pomoću kompleksnog algoritma kojeg je izumio čovjek pod pseudonimom <span class="naglaseno">Satoshi Nakamoto.</span> Transakcije u mreži Bitcoin se bilježe u popisu transakcija koristeći vlastitu valutu. Plaćanja se provode na principu <span class="naglaseno">peer-to-peer</span> mreže, bez <span class="naglaseno">središnje institucije</span> ili jednog administratora.</p>
+                <a href="#valute">Cijena bitcoina</a>
+            </div>
+        </div>
+        <div class="informacije">
+            <img class="informacijeSlika centar-v" src="slike/bitcoin-g2558c1547_640.jpg" alt="">
+        <div  class="informacijeText" >
+            <h2>Blockchain</h2>
+            <hr>
+            <p>Tehnološki temelj iz kojeg proizlaze kriptovalute je takozvani <span class="naglaseno">blockchain.</span> Blockchain je <span class="naglaseno">decentralizirana</span> mreža računala koja su međusobno povezana i svako pohranjuje podatke zasebno. U slučaju kriptovaluta, pohranjene informacije su vrsta <span class="naglaseno">otvorene knjige novca</span> u koju se upisuje koji sudionik mreže ima koliko jedinica dotične kriptovalute i kako se situacija mijenja kao rezultat <span class="naglaseno">transakcija.</span></p>
+            <a href="#kalkulator">Mogućnosti kriptovaluta</a>
+        </div>
+    </div>
+    <hr style="width: 95%; margin-bottom: 100px;">
+        </section>
+        <section class="centar-h kalkulator">
+            <div id="nasloviKalkulator">
+                <h4 >Novi način zarade</h4>
+                <h2 >Vaš novac nikada nije bio sigurniji</h2>
+                <p>Osnovno načelo kriptovaluta jest da bi treće strane, poput banaka, mogle postati suvišne zbog tehničke strukture blockchaina. Svoj novac ne morate više nikome "povjeravati", jer sigurnost jamče decentralizirana mreža i kriptografska enkripcija. Međutim, moguća područja primjene blockchaina daleko nadilaze područje financijskog sektora.</p>
+            </div>
+            <div class="centar-v">
+                <img style="float: right;max-width: 100%;" src="slike/slika8.png" alt="">
+            </div>
+        </section>
+        <section style="padding-bottom: 200px;">
+            <div style="margin-top: 150px;" id="valuteText">
+                <h3>vrijednost najpoznatijih kriptovaluta</h3>
+                <h1>Saznajte točnu cijenu</h1>
+            </div>
+            <div class="centar-h" id="valuteText">
+                <p  style="width:65%">Pratite vrijednost najpoznatijih kriptovaluta u udobnosti svog doma. Uz uvid u kretanje cijena, moći ćete sigurno kupiti, prodati, uložiti ili štediti kriptovalute. Uz cijenu prikazan je i postotak promjene u posljednjih 24 sata. Ulaganje može biti dugoročno ili kratkoročno, ovisno o strategiji zarade kupca.</p>
+            </div>
+            <div class="centar-h" id="valute">
+                <div class="cValuta">
+                    <div class="ValutaSimbol centar-v">
+                        <i>₿</i>
+                    </div>
+                    <div class="ValutaIme">
+                    <h4>Bitcoin</h4>
+                    <p id="btcCijena"></p>
+                </div>
+                <div class="promjenaVrijednosti centar-v" style="float: inline-end;">
+                    <p id="BTCpadRast"></p>
+                </div>
+                </div>
+                <div class="cValuta">
+                    <div class="ValutaSimbol centar-v">
+                        <i>Ξ</i>
+                    </div>
+                    <div class="ValutaIme">
+                    <h4>Ethereum</h4>
+                    <p id="ethCijena"></p>
+                </div>
+                <div class="promjenaVrijednosti" style="float: inline-end;">
+                    <p id="ETHpadRast"></p>
+                </div>
+                </div>
+                <div class="cValuta">
+                    <div class="ValutaSimbol centar-v">
+                        <i>₳</i>
+                    </div>
+                    <div class="ValutaIme">
+                    <h4>Cardano </h4>
+                    <p id="adaCijena"></p>
+                </div>
+                <div class="promjenaVrijednosti" style="float: inline-end;">
+                    <p id="ADApadRast"></p>
+                </div>
+                </div>
+            </div>
+            <div class="centar-h" id="valute">
+                <div class="cValuta">
+                    <div class="ValutaSimbol centar-v">
+                        <i>₮</i>
+                    </div>
+                    <div class="ValutaIme">
+                    <h4>Tether</h4>
+                    <p id="USDTCijena"></p>
+                </div>
+                <div class="promjenaVrijednosti centar-v" style="float: inline-end;">
+                    <p id="USDTpadRast"></p>
+                </div>
+                </div>
+                <div class="cValuta">
+                    <div class="ValutaSimbol centar-v">
+                        <i>Ł</i>
+                    </div>
+                    <div class="ValutaIme">
+                    <h4>Litecoin</h4>
+                    <p id="ltcCijena"></p>
+                </div>
+                <div class="promjenaVrijednosti" style="float: inline-end;">
+                    <p id="ltcpadRast"></p>
+                </div>
+                </div>
+                <div class="cValuta">
+                    <div class="ValutaSimbol centar-v">
+                        <i>Ⱥ</i>
+                    </div>
+                    <div class="ValutaIme">
+                    <h4>Algorand</h4>
+                    <p id="algoCijena"></p>
+                </div>
+                <div class="promjenaVrijednosti" style="float: inline-end;">
+                    <p id="algopadRast"></p>
+                </div>
+                </div>
+            </div>
+        </section>
+        <section class="centar-h kalkulator" id="kupnja">
+            <div class="centar-v">
+                <img style="float: left;max-width: 110%;" src="slike/slika9.png" alt="">
+            </div>
+            <div id="nasloviKalkulator" style="width: 90%;margin-left: 100px;">
+                <h4 >Kupovina</h4>
+                <h2 >Kriptovalute po povoljnim cijenama</h2>
+                <div class="kalkulatorElementi">
+                <label class="kalkulatorElement" for="valuta">Valuta:</label>
+                <select value="Bitcoin" style="font-family:'Poppins';text-align: center;" id="izborValute" name="valuta" onchange="racun()">
+                <option value="Bitcoin">Bitcoin</option>
+                <option value="Ethereum">Ethereum</option>
+                <option value="Cardano">Cardano</option>
+                <option value="Tether">Tether</option>
+                <option value="Litecoin">Litecoin</option>
+                <option value="Algorand">Algorand</option>
+                </select>
+                
+                <label class="kalkulatorElement" for="kolicinaValute">Količina:</label>
+                <input  type="number" value="0" min="1" max="30" id="kolicinaValute" name="kolicinaValute" style="font-family:'Poppins';text-align: center;" onchange="racun()"> 
+                <p style="margin-top: 10px;">Cijena: <span style="text-transform: lowercase;" id="ukupnoValute"></span></p>     
+                <input style="font-family:'Poppins';" type="button" value="Kupi" onclick="window.location.href ='podaci.html';">
+            </div>   
+            </div>
+        </section>
+        <footer class="centar-h">
+            <div class="footer">
+                <h5>Dijelovi</h5>
+                <hr>
+                <ul>
+                    <li><a href="#pocetniDioText">Početak</a></li>
+                    <li><a href="#informacijeNaslov">Informacije</a></li>
+                    <li><a href="#nasloviKalkulator">Sigurnost</a></li>
+                    <li><a href="#valuteText">Cijene</a></li>  
+                    <li><a href="#kupnja">Kupnja</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer">
+                <h5>O kriptovalutama</h5>
+                <hr >
+                <p style="font-family: Poppins;">Kriptovaluta je vrsta digitalnog novca. Djeluje na osnovi kriptografskih algoritama. Ima sve osobine prave valute, osim što iza njih ne stoji autoritet države i postoje samo u elektroničkom obliku.</p>
+            </div>
+        </footer>
+        <hr>
+        <div style="display: flex;">
+            <p id="copy">&copy; 2023 Crypto</p>
+            <img id="logo2" class="centar-v" src="slike/logo4.png" alt="logo">
+        </div>
+    </main>
+    </body>
+    <script src="js/script.js"></script>
+</html>

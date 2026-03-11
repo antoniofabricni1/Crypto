@@ -1,0 +1,286 @@
+body{
+    background-color: #0B0500;
+}
+nav{
+    background-color: #04191f00;
+border-bottom: 2px solid #000000;
+}
+nav img{
+    max-height: 28px;
+    margin-right: 10px;
+}
+footer{
+    color: #cacaca;
+    display: flex;
+
+    border-top: 1px solid #cacaca;
+    padding: 80px 0;
+} 
+#naslov, #naslov:hover{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    letter-spacing: 25px;
+    text-align: center;
+    color: aliceblue;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 30px;
+}
+#pocetniDio{
+    color: #cacaca;
+    text-align: center;
+    padding-top: 100px;
+    background-image: url("../slike/man-gc6393f6c0_1920.jpg");
+    background-repeat: no-repeat; 
+    background-position: 50% 0%;
+    height: 400px;
+
+}
+#pocetniDioText{
+    width: 60%;
+    font-weight: 600;
+}
+#pocetniDioText h1{
+    font-size: 70px;
+    font-family: 'Roboto';
+}
+#pocetniDioText p{
+    font-family: 'Poppins';
+}
+#informacije{
+    border: 2px solid #3a3a3a;
+}
+#informacijeNaslov{
+    margin-left: 30px;
+    color: #cacaca;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-family: 'Roboto';
+    font-size: 30px;
+    font-weight: 700;
+}
+#informacijeNaslov h1{
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+#valuteText{
+    color: #cacaca;
+    text-align: center;
+    font-family: 'Roboto';
+}
+#valuteText h3{
+    font-size: 25px;
+    margin: 0px;
+    text-transform: uppercase;
+    color: #146C94;
+}
+#valuteText h1{
+    font-size: 70px;
+    margin: 0px;
+}
+#valuteText p{
+    font-family: 'Poppins';
+}
+#valute{
+    display: flex;
+    margin: 50px 0px;
+}
+
+#nasloviKalkulator{
+    font-family: 'Roboto';
+    text-align: left;
+    margin: 15% 1vw;
+    max-width: 50%;
+
+}
+#nasloviKalkulator h4{
+    font-size: 25px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    margin-top: 120px;
+    color: #DA0037;
+}
+#nasloviKalkulator h2{
+    font-size: 70px;
+    margin-top: 0;
+    color: #171717;
+    margin-bottom: 5px;
+}
+#nasloviKalkulator p{
+    margin-top: 0;
+    font-family: 'Poppins';
+}
+#copy{
+    color: #cacaca;
+    margin-left: 5%;
+    font-weight: 700;
+    font-family: 'Poppins';
+}
+#logo2{
+    position: relative; 
+    height: 20px;
+    top: 18px;
+    left:80%;
+    filter: grayscale(100%)
+}
+.centar-h{
+    display: flex;
+	justify-content: center;
+}
+.centar-v{
+    display: flex;
+	align-items: center;
+}
+.informacije{
+    margin-bottom: 30px;
+    float: left;
+    margin-left: 30px;
+    margin-right: 30px;
+    padding: 0px 10px;
+  background-color: #181818;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: #146C94 3px solid;
+}
+.informacijeText{
+    float: right;
+    width: 60%;
+    color: #cacaca;
+}
+.informacijeText h2{
+    font-size: 30px;
+    color: #e7e7e7;
+    font-family: 'Roboto';
+}
+.informacijeText p{
+    font-family: 'Poppins';
+    font-size: 1.3vw;
+}
+.informacijeText a
+{
+    font-family: 'Poppins';
+    font-size: 20px;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #cacaca;
+    padding: 10px;
+    border: 3px solid #146C94;
+    border-radius: 5px;
+    float: right;
+    font-weight: 700;
+    position: relative;
+    bottom: 10px;
+    right: 10px;
+
+}
+.informacijeText a:hover{
+    background-color: #003c4d;
+    border: 3px solid #07303b;
+    transition: 0.5s ease-out;
+}
+.informacijeSlika{
+    width: 35%;
+    margin-right: 10px;
+    float: left;
+    border-right: #19A7CE 1px solid;
+}
+.cValuta{
+    width:30%;
+    color: #cacaca;
+    margin: 0px 10px;
+    border: #cacaca 1px solid;
+    padding: 10px;
+    display: flex;
+    background-color: #161616;
+}
+.cValuta h4{
+    font-family: 'Roboto';
+    font-size: 20px;
+    color: #19A7CE;
+}
+.ValutaSimbol{
+    color: #146C94;
+    width: 24%;
+    font-size: 500%;
+    margin-left: 10px;
+    border-right: #cacaca 1px solid;
+    text-align: center;
+    margin-left: 0.5vw;
+
+}
+.ValutaIme{
+    width: 35%;
+    padding-left: 7%;
+    font-family: 'Poppins';
+}
+.promjenaVrijednosti{
+    width:35%;
+    font-size: 250%;
+    padding: 0 7%;
+    font-family: 'Poppins';
+}
+.kalkulator{
+    max-width: 100%;
+    background-color: #ebebeb;
+    margin: 0;
+    display: flex;
+    padding: 100px 20px;
+}
+.kalkulator img{
+    margin-right: 0;
+    float: right;
+
+}
+.kalkulatorElementi{
+    margin-top: 20px;
+    border: 2px solid #c7c7c7;
+    border-radius: 5px;
+    padding: 10px;
+    max-width: 80%;
+    display:grid;
+    text-align: center;
+    font-family:'Poppins';
+}
+.kalkulatorElementi label,
+.kalkulatorElementi p,
+.kalkulatorElementi input,
+.kalkulatorElementi select{
+    font-weight: 700;
+}
+.kalkulatorElementi span{
+    color: #DA0037;
+}
+.kalkulatorElement{
+    margin-top: 10px;
+}
+.podaciUnos{
+    margin-bottom: 10px;
+    font-size: 1.5vw;
+    font-family:'Poppins';
+}
+.footer{
+margin: 0 6%;
+    margin-top: 10px;
+}
+.footer h5{
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 3px;
+    font-family: 'Roboto';
+    text-transform: uppercase;
+}
+.footer a,
+.footer a:hover
+{
+    font-family: 'Poppins';
+    color: #cacaca;
+    text-decoration: none;
+}
+.naglaseno{
+    color: #19A7CE;
+}
+::selection{
+    color:#000000;
+    background-color: #cacaca;
+}
